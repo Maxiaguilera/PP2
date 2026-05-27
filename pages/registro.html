@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Usuario</title>
+</head>
+<body>
+    <h1>Crear Nueva Cuenta</h1>
+    <p>Por favor, complete el siguiente formulario para crear una nueva cuenta.</p>
+    <form action="registro.php" method="POST">
+        <input type="text" name="nombre" placeholder="Nombre completo" required>
+        <input type="email" name="email" placeholder="Correo electrónico" required>
+        <input type="text" name="dni" placeholder="DNI" required>
+        <input type="date" name="fecha_nac" placeholder="Fecha de nacimiento">
+        <input type="text" name="domicilio" placeholder="Domicilio">
+        <input type="text" name="cod_postal" placeholder="Código Postal">
+        <textarea name="observacion" placeholder="Observaciones"></textarea>
+        <input type="password" name="password" placeholder="Contraseña" required>
+        <input type="password" name="password_confirm" placeholder="Confirmar Contraseña" required>
+        <select name="rol_id" required>
+            <option value="" disabled>Seleccione un rol</option>
+            <option value="1">Admin</option>
+            <option value="2">Operador</option>
+            <option value="3">Viewer</option>
+        </select><br><br>
+        <label for="activo">Activo</label>
+        <input type="checkbox" name="activo" checked>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
